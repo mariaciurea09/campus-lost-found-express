@@ -1,4 +1,4 @@
 .venv/
 .idea/
 _pycache_/
-campus_lf.db
+#campus_lf.db
