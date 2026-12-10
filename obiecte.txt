@@ -1,0 +1,75 @@
+Căști wireless JBL negre|Electronice|Sala A103|andrei|Activ
+Încărcător laptop USB-C Lenovo 65W|Electronice|Laborator Electronică L204|maria|Activ
+Mouse wireless Logitech MX Master|Electronice|Sala B201|alexandru|Activ
+Stick USB Kingston 64GB argintiu|Electronice|Amfiteatrul P1|mihai|Activ
+Baterie externă Anker 10000mAh|Electronice|Biblioteca Centrală etaj 1|stefan|Activ
+Căști Apple AirPods în carcasă albă|Electronice|Cantina Studențească|diana|Activ
+Cablu HDMI 2m negru|Electronice|Sala C105|cristian|Activ
+Calculator științific Casio fx-991EX|Electronice|Sala C302|vlad|Recuperat
+Adaptor USB-C la HDMI alb|Electronice|Laborator Rețele L102|bogdan|Activ
+Smartwatch Xiaomi Mi Band 8 negru|Electronice|Sala de sport|radu|Activ
+Hard disk extern Seagate 1TB|Electronice|Sala de lectură nr. 2|gabriel|Activ
+Încărcător iPhone Lightning alb|Electronice|Hol Corp A parter|ioana|Activ
+Boxă portabilă Sony albastră|Electronice|Cămin C4 parter|razvan|Recuperat
+Tableta grafică Wacom Intuos mică|Electronice|Laborator Grafică G04|teodora|Activ
+Cititor carduri SD USB 3.0|Electronice|Laborator Fizică F101|cosmin|Activ
+Portofel piele maro|Accesorii|Biblioteca Centrală etaj 1|larisa|Activ
+Ochelari de vedere cu ramă neagră|Accesorii|Amfiteatrul P2|elena|Activ
+Ceas de mână Casio metalic argintiu|Accesorii|Sala A204|george|Activ
+Ochelari de soare Ray-Ban negri|Accesorii|Terasă Cantină|bianca|Activ
+Brățară argintie cu pandantiv|Accesorii|Toaletă Corp B etaj 1|ana|Activ
+Portofel textil negru cu fermoar|Accesorii|Sala D102|denisa|Recuperat
+Curea piele neagră bărbați|Accesorii|Vestiar Sala de sport|vlad|Activ
+Suport carduri metalic negru|Accesorii|Hol Secretariat Corp B|cristian|Activ
+Eșarfă bleumarin cu model geometric|Accesorii|Amfiteatrul A01|sorina|Activ
+Toc ochelari rigid albastru închis|Accesorii|Sala B108|raluca|Activ
+Inel argintiu simplu|Accesorii|Laborator Chimie C201|madalina|Recuperat
+Ceas smartwatch curea silicon roz|Accesorii|Sala E203|alina|Activ
+Legitimație student și card transport|Acte|Secretariat Corp B|elena|Activ
+Card bancar BCR pe numele Popescu|Acte|Bancomat Hol Corp A|andrei|Activ
+Carte de identitate în folie transparentă|Acte|Biblioteca Centrală intrare|maria|Activ
+Permis de conducere în husă neagră|Acte|Parcare Campus Corp D|bogdan|Activ
+Carnet de student vizat anul 2|Acte|Sala A101|larisa|Activ
+Abonament metrou și STB|Acte|Stație autobuz Campus|ioana|Recuperat
+Card acces cămin și cartelă cantină|Acte|Cantina Studențească casierie|mihai|Activ
+Adeverință medicală în dosar plastic|Acte|Cabinet Medical Campus|diana|Activ
+Card bancar ING albastru|Acte|Automatul de cafea Corp C|stefan|Activ
+Legitimație bibliotecă universitară|Acte|Sala de lectură nr. 1|teodora|Recuperat
+Legătură chei cu breloc albastru|Chei|Cantina Studențească|vlad|Activ
+Cheie yală cu etichetă roșie C312|Chei|Cămin C3 hol intrare|cosmin|Activ
+Set 3 chei cu breloc Turnul Eiffel|Chei|Sala B305|ana|Activ
+Cheie auto Volkswagen cu telecomandă|Chei|Parcare Corp A|razvan|Activ
+Cheie cameră cămin cu șnur verde|Chei|Curte interioară Campus|gabriel|Activ
+Legătură 2 chei mici de lacăt|Chei|Vestiar Băieți Sport|george|Recuperat
+Cheie apartament cu breloc piele neagră|Chei|Amfiteatrul P3|raluca|Activ
+Cheie cu breloc lanternă LED|Chei|Hol Corp D etaj 2|radu|Activ
+Rucsac negru cu caiete de curs|Bagaje|Amfiteatrul P1|andrei|Activ
+Geantă laptop gri 15.6 inch|Bagaje|Sala L301|maria|Activ
+Sacoșă textilă crem cu cărți|Bagaje|Biblioteca Centrală etaj 2|sorina|Activ
+Rucsac sport Nike albastru|Bagaje|Tribună Sala de sport|mihai|Activ
+Penar negru plin cu pixuri și creioane|Bagaje|Sala A202|bianca|Recuperat
+Husă laptop neopren neagră 14 inch|Bagaje|Laborator Programare L105|denisa|Activ
+Geantă umăr mică maro|Bagaje|Cafenea Campus|alina|Activ
+Troler mic negru de cabină|Bagaje|Recepție Cămin C1|cristian|Recuperat
+Rucsac roșu Decathlon 20L|Bagaje|Hol Corp B etaj 2|elena|Activ
+Hanorac gri cu fermoar|Îmbrăcăminte|Sala de sport|elena|Activ
+Geacă subțire bleumarin de primăvară|Îmbrăcăminte|Cuier Amfiteatrul A02|stefan|Activ
+Pulover tricotat bej mărimea M|Îmbrăcăminte|Sala C204|ioana|Activ
+Șapcă neagră Adidas|Îmbrăcăminte|Teren tenis Campus|bogdan|Activ
+Căciulă tricotată gri închis|Îmbrăcăminte|Hol Corp A etaj 1|radu|Recuperat
+Mănuși negre din lână|Îmbrăcăminte|Biblioteca Centrală garderobă|madalina|Activ
+Hanorac negru cu glugă fără imprimeu|Îmbrăcăminte|Laborator Electronică L201|alexandru|Activ
+Jachetă denim albastră|Îmbrăcăminte|Cantina Studențească colț|diana|Activ
+Fular gri în carouri|Îmbrăcăminte|Sala D201|larisa|Recuperat
+Termos inox argintiu 500ml|Altele|Sala A104|maria|Activ
+Umbrelă pliabilă neagră|Altele|Intrare Corp C|george|Activ
+Sticlă apă reutilizabilă albastră|Altele|Sala de sport|ana|Activ
+Agendă A5 copertă roșie|Altele|Biblioteca Centrală etaj 1|teodora|Activ
+Curs tipărit Analiză Matematică spiralat|Altele|Amfiteatrul P1|cosmin|Activ
+Cască bicicletă albă|Altele|Rastel biciclete Corp A|razvan|Activ
+Umbrelă automată bleumarin|Altele|Secretariat Corp B|sorina|Recuperat
+Cutie prânz plastic transparent|Altele|Cantina Studențească|raluca|Activ
+Manual Electronică Analogică|Altele|Laborator Electronică L204|vlad|Activ
+Cană termos neagră cu capac|Altele|Sala B102|gabriel|Activ
+Dosar cu șină și foi de laborator|Altele|Hol Corp C parter|denisa|Recuperat
+Set riglă echer și compas în husă|Altele|Sala G101|alina|Activ
