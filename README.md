@@ -13,7 +13,7 @@ Aplicația este proiectată pe o arhitectură modulară orientată pe obiecte (*
 ---
 
 ## 2. Structura proiectului
-
+```text
 campus-lost-found-express/
 ├── main.py                    # Punctul de intrare în aplicație (inițializează DB și pornește GUI)
 ├── gui_app.py                 # Interfața grafică completă (Login/Register, Căutare, Publicare, Alerte)
@@ -33,7 +33,7 @@ campus-lost-found-express/
 ├── obiecte.txt                # Date de test pentru obiecte (75 de înregistrări)
 ├── pyproject.toml             # Configurația proiectului și dependențele externe
 └── uv.lock                    # Blocarea versiunilor exacte ale pachetelor Python
-
+```
 
 ## 3. Instrucțiuni complete de rulare
 
