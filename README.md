@@ -130,6 +130,6 @@ Dacă ai rulat pasul de populare (`incarca_txt.py`), te poți autentifica imedia
   * `BorderedGridTable` – tabel personalizat cu linii de despărțire verticale și orizontale aliniate între antet și rânduri, derulare cu rotița mouse-ului și coloană dedicată de acțiuni individuale pe fiecare rând.
   
 * **Organizare pe 3 secțiuni principale:**
-  1. **Obiecte Active (Căutare):** Bară de filtrare după cuvânt-cheie și categorie, tabelul complet al obiectelor active și buton individual de recuperare.
-  2. **Publică Obiect Găsit:** Formular pentru înregistrarea unui obiect nou.
-  3. **Alertele Mele:** Formular de activare a alertelor, tabelul cu *Alerte active* și lista de *Notificări primite*.
+  * **Obiecte Active (Căutare):** Bară de filtrare după cuvânt-cheie și categorie, tabelul complet al obiectelor active și buton individual de recuperare.
+  * **Publică Obiect Găsit:** Formular pentru înregistrarea unui obiect nou.
+  * **Alertele Mele:** Formular de activare a alertelor, tabelul cu *Alerte active* și lista de *Notificări primite*.
