@@ -77,7 +77,6 @@ La prima pornire, sistemul creează automat fișierul **`campus_lf.db`** (dacă 
 Dacă ai rulat pasul de populare (`incarca_txt.py`), te poți autentifica imediat folosind oricare dintre conturile predefinite (sau îți poți crea un cont nou din tab-ul **Cont Nou (Register)**):
 * **Utilizator:** `maria` | **Parolă:** `maria1234`
 * **Utilizator:** `larisa` | **Parolă:** `larisa1234`
-* **Utilizator:** `andrei` | **Parolă:** `andrei1234`
 
 ---
 
@@ -108,7 +107,7 @@ Dacă ai rulat pasul de populare (`incarca_txt.py`), te poți autentifica imedia
 
 ### 4.4. Sincronizarea orei prin API extern și calculul timpului relativ (`datetime_service.py`, `time_calculator.py`)
 * **Preluarea orei exacte din API (`DateTimeService`):** Interoghează endpoint-ul `https://time.now/developer/api/time?timezone=Europe%2FBucharest` pentru a obține ora oficială a României. Răspunsul brut în formatul standard `YYYY-MM-DD HH:MM:SS`.
-* 
+
 * **Mecanism automat de rezervă:** Dacă conexiunea la internet lipsește sau API-ul nu răspunde (`requests.RequestException`), serviciul comută transparent pe ora locală a sistemului (`datetime.now()`), garantând funcționarea neîntreruptă a aplicației.
   
 * **Calculul timpului scurs (`TimeCalculator`):** La fiecare afișare a listei de obiecte active, timestamp-ul salvat la publicare este comparat cu ora curentă preluată din API, iar diferența este convertită într-un format ușor de citit.
@@ -129,7 +128,7 @@ Dacă ai rulat pasul de populare (`incarca_txt.py`), te poți autentifica imedia
 * **Componente vizuale personalizate în `tkinter`:**
   * `RoundedEntry` și `RoundedButton` – câmpuri de introducere și butoane cu colțuri rotunjite și efecte vizuale la focalizare;
   * `BorderedGridTable` – tabel personalizat cu linii de despărțire verticale și orizontale aliniate între antet și rânduri, derulare cu rotița mouse-ului și coloană dedicată de acțiuni individuale pe fiecare rând.
-  * 
+  
 * **Organizare pe 3 secțiuni principale:**
   1. **Obiecte Active (Căutare):** Bară de filtrare după cuvânt-cheie și categorie, tabelul complet al obiectelor active și buton individual de recuperare.
   2. **Publică Obiect Găsit:** Formular pentru înregistrarea unui obiect nou.
