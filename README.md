@@ -31,6 +31,7 @@ campus-lost-found-express/
 ├── incarca_txt.py             # Script utilitar pentru popularea bazei de date din fișiere .txt
 ├── utilizatori.txt            # Date de test pentru utilizatori (25 de conturi)
 ├── obiecte.txt                # Date de test pentru obiecte (75 de înregistrări)
+├── requirements.txt           # Lista dependențelor externe (requests)
 ├── pyproject.toml             # Configurația proiectului și dependențele externe
 └── uv.lock                    # Blocarea versiunilor exacte ale pachetelor Python
 ```
@@ -48,14 +49,14 @@ git clone [https://github.com/mariaciurea09/campus-lost-found-express.git](https
 cd campus-lost-found-express
 ```
 
-### Pasul 2: Configurarea mediului virtual și instalarea dependențelor
-Proiectul utilizează singura dependență externă **`requests`** (restul modulelor – `tkinter`, `sqlite3`, `hashlib`, `datetime`, `os` – fac parte din biblioteca standard Python).
+### Pasul 2: Instalarea dependențelor
+Deschide terminalul în folderul principal al proiectului (unde se află fișierul `requirements.txt`) și rulează comanda:
 
-* **Folosind `pip` în terminal:**
-  ```bash
-  python -m pip install requests
-  ```
-  *(Dacă mediul virtual `.venv` nu este activat în terminal pe Windows, rulează: `.\.venv\Scripts\python.exe -m pip install requests`)*
+```bash
+pip install -r requirements.txt
+```
+
+*(Dacă comanda `pip` nu este recunoscută direct în terminal, rulează `python -m pip install -r requirements.txt`.)*
 
 ### Pasul 3: Popularea bazei de date cu date de test
 Pentru a încărca cei 25 de utilizatori din `utilizatori.txt` și cele 75 de obiecte din `obiecte.txt` în baza de date `campus_lf.db`, rulează scriptul de import:
